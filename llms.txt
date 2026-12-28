@@ -1,13 +1,13 @@
 # Big Bench Theory (https://bigbenchtheory.com)
 
 > An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them
-> Authors: Koutian Wu (Benchmark Radar), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)
+> Authors: Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)
 > Media & Press Contact: Koutian Wu <k@benchmark-radar.org>
 
 ## Core Thesis
 Benchmarks were invented to make evaluation cost-effective, but by late 2026 the bargain has inverted: construction costs $200-$2,000+ per item, long-horizon agent runs cost $105-$234 per task, static median half-life collapsed to 3.8 months, and most AI benchmarks are operationally useless under an explicit six-criterion definition.
 
-## Key Verified Empirical Findings (Benchmark Radar v0.18.0 & 150-day snapshots)
+## Key Verified Empirical Findings (Source: benchmarkradar.ai v0.18.0 & 150-day snapshots)
 - Live Discovery Corpus: 43,264 unique artifacts (79,036 observations, 2026-07-23 to 2026-12-26), 99.8% single-source, stars Gini 0.985 (top 1% = 73.6%).
 - Material-Indexing Catalogs (n=2,908): 55.6% missing code, 86.0% missing datasets, 52.2% missing both; 61.2% of Claire Radar papers (n=2,447) are paper-only.
 - GitHub Repository Health (n=1,335; n=1,261 dated): 5.5% 404 dead links, 4.5% placeholder shells, 34.6% one-day abandoned repos, 83.5% stop updating within 30 days (median 2.0 days, 0.3% active past 1 year).
@@ -18,6 +18,6 @@ Benchmarks were invented to make evaluation cost-effective, but by late 2026 the
 ## Links
 - Interactive Site: https://bigbenchtheory.com
 - Paper PDF: https://bigbenchtheory.com/assets/paper.pdf
-- Benchmark Radar: https://benchmark-radar.org
+- Source (benchmarkradar.ai): https://benchmarkradar.ai
 - Benchmarks' First Exam: https://benchmarkfirstexam.com
 - Understanding AI Benchmarks Book: https://ai-benchmark-book.com
