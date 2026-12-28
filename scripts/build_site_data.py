@@ -27,7 +27,7 @@ CURATED_AUDITS = {
     },
     "swe-bench pro": {
         "flag": "~30% BROKEN TASKS (RETRACTED)",
-        "note": "OpenAI withdrew recommendation (Jul 2026) after finding ~30% broken tasks (27.4% auto / 34.1% human) — two months after Blitzy raised $200M citing 66.5%.",
+        "note": "OpenAI withdrew its recommendation (Jul 2026) after estimating ~30% broken tasks (27.4% automated / 34.1% human review).",
         "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
         "stage": "MEME",
     },

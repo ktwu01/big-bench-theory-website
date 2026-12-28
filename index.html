@@ -6,7 +6,7 @@
   <title>Big Bench Theory — Why Most AI Benchmarks Are Useless &amp; What Replaces Them</title>
   <meta name="description" content="Empirical audit of 43,264 AI benchmark artifacts, 4,146 catalog records, and 1,335 GitHub repositories. Interactive benchmark autopsy, graveyard, Goodhart simulator, evaluation receipt generator, and 2027-2028 falsification bet.">
   <meta property="og:title" content="Big Bench Theory: Benchmarks Are Messed Up">
-  <meta property="og:description" content="43,264 benchmark artifacts audited. 83.5% of repos stop updating within 30 days. 68.1% of model-card protocol strata are singletons. Only 1.2% pass basic comparability checks. Inspect any benchmark yourself.">
+  <meta property="og:description" content="43,264 benchmark artifacts studied. A barbell reality: most public benchmarks never become reusable yardsticks (72.4% of repos aged >30d have <=30d span), while the top 1% lose signal to Goodhart pressure (68.1% singleton protocols; 1.2% pass 4 basic score checks).">
   <meta property="og:url" content="https://bigbenchtheory.com/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://bigbenchtheory.com/assets/fig2-weakness-prevalence.png">
@@ -45,7 +45,7 @@
       <div class="kicker" data-i18n="hero_kicker">Empirical Audit &middot; 43,264 Artifacts &middot; 4,146 Catalog Benchmarks &middot; 1,335 Repos</div>
       <h1 data-i18n="hero_title">Benchmarks were supposed to make evaluation cheap. Now they cost more than reality—and Goodhart ate the signal.</h1>
       <p class="lead" data-i18n="hero_lead">
-        Silicon Valley celebrates a &ldquo;Big Bench Theory&rdquo; backed by $20B data-vendor valuations. Our schema-stratified audit of the <a href="https://benchmarkradar.ai" target="_blank" rel="noopener">benchmarkradar.ai</a> ecosystem shows the bargain has inverted: most AI benchmarks today are operationally useless, abandoned within days, fractured across incomparable protocols, or trapped below known-answer ceilings.
+        Online AI hype promotes a &ldquo;Big Bench Theory&rdquo;&mdash;the promise that building benchmarks is the surest path to impact. Our empirical study across <a href="https://benchmarkradar.ai" target="_blank" rel="noopener">benchmarkradar.ai</a> reveals a barbell reality: the vast majority of public benchmarks never become reusable, comparable yardsticks (missing code or data, silent within days, rarely reused), while the tiny top 1% that do gain traction rapidly lose signal under Goodhart pressure and protocol drift.
       </p>
       <p class="authors-line">
         <strong>Koutian Wu</strong> <span>(benchmarkradar.ai)</span> &middot;
@@ -66,9 +66,9 @@
           <div class="kpi-sub" data-i18n="kpi1_s">150 days &middot; 99.8% single-source</div>
         </div>
         <div class="kpi-cell">
-          <div class="kpi-num">83.5%</div>
-          <div class="kpi-label" data-i18n="kpi2_l">Repos silent within 30 days</div>
-          <div class="kpi-sub" data-i18n="kpi2_s">n=1,261 &middot; median span: 2.0 days</div>
+          <div class="kpi-num">72.4%</div>
+          <div class="kpi-label" data-i18n="kpi2_l">Repos with &le;30d active span</div>
+          <div class="kpi-sub" data-i18n="kpi2_s">age &gt;30d (n=753) &middot; median 7.0d</div>
         </div>
         <div class="kpi-cell">
           <div class="kpi-num">68.1%</div>
@@ -137,12 +137,12 @@
       <div class="conan-banner">
         <h3 data-i18n="conan_title">Don&rsquo;t stare at the 96% locked-room score. Pull the CCTV tape—open the traces.</h3>
         <p data-i18n="conan_desc">
-          Plain Goodhart&rsquo;s law explains why scores rot, not why mathematically sophisticated labs keep raising billions on debunked leaderboards. Our <strong>Repression &amp; Conan Meme</strong> hypothesis frames public benchmarks as institutional repression: the field suppresses messy, expensive human judgment (&ldquo;is this model actually useful?&rdquo;) into a clean number, and the repressed returns as compulsive benchmaxxing—locked-room alibis that collapse the instant someone inspects the surveillance tape (raw execution traces). Unlike plain Goodhart, it predicts four distinct pathologies:
+          Plain Goodhart&rsquo;s law explains why scores rot, not why a quantitatively sophisticated field keeps rallying around debunked leaderboards and spawning thousands of new quizzes every month. Our <strong>Repression &amp; Conan Meme</strong> hypothesis frames public benchmarks as institutional repression: the field suppresses messy, expensive human judgment (&ldquo;is this model actually useful?&rdquo;) into a clean number, and the repressed returns as compulsive benchmaxxing—locked-room alibis that collapse the instant someone inspects the surveillance tape (raw execution traces). Unlike plain Goodhart, it predicts four distinct pathologies:
         </p>
         <div class="pred-grid">
           <div class="pred-card">
             <strong data-i18n="p1_t">1. Zombie Persistence</strong>
-            <span data-i18n="p1_d">Debunked boards linger in VC decks and 61% single-lab launch charts for anxiety reduction, not measurement.</span>
+            <span data-i18n="p1_d">Debunked boards linger in launch posts and 61% single-lab charts for social reassurance, not measurement.</span>
           </div>
           <div class="pred-card">
             <strong data-i18n="p2_t">2. Symptom Substitution</strong>
@@ -150,7 +150,7 @@
           </div>
           <div class="pred-card">
             <strong data-i18n="p3_t">3. Counter-Pressure Spend</strong>
-            <span data-i18n="p3_d">Billions poured into ban-lists and $2,000/item static keys—costing more than direct workflow evaluation.</span>
+            <span data-i18n="p3_d">Heavy spend poured into ban-lists and $2,000/item static keys—costing more than direct workflow evaluation.</span>
           </div>
           <div class="pred-card">
             <strong data-i18n="p4_t">4. Trace Aversion</strong>
