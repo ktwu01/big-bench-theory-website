@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build compact real-data JSON files for bigbenchtheory.com from Benchmark Radar & BFE.
+"""Build compact real-data JSON files for bigbenchtheory.com from benchmarkradar.ai & BFE.
 
 Emits:
   - data/summary.json         (key aggregates from corpus_analysis.json)
@@ -39,8 +39,8 @@ CURATED_AUDITS = {
     },
     "livecodebench": {
         "flag": "ADOPTION COLLAPSE (63% -> 0%)",
-        "note": "Dropped from 63% of developer model reports in 2024-2025 to 0% in Q4 2026 (Benchmark Radar v0.18.0).",
-        "url": "https://benchmark-radar.org/",
+        "note": "Dropped from 63% of developer model reports in 2024-2025 to 0% in Q4 2026 (Source: benchmarkradar.ai v0.18.0).",
+        "url": "https://benchmarkradar.ai/",
         "stage": "HUSK",
     },
     "terminal-bench": {
