@@ -88,12 +88,15 @@
   <section id="autopsy">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-num" data-i18n="s1_num">01 / Interactive Forensic Tool</div>
+        <div class="sec-num" data-i18n="s1_num">01 / Catalog &amp; Third-Party Audit Index</div>
         <h2 data-i18n="s1_title">The Benchmark Autopsy: Check Any Benchmark in 1 Second</h2>
-        <p data-i18n="s1_desc">Search all 3,788 merged benchmarkradar.ai catalog records (v0.18.0 + BFE 1.1 model-card levels + primary-source defect audits). Export a 1200&times;630 forensic share card straight to X or Xiaohongshu.</p>
+        <p data-i18n="s1_desc">Search all 3,788 merged benchmarkradar.ai catalog records (v0.18.0 + BFE 1.1 model-card levels + categorized third-party published audits). Export a 1200&times;630 summary card straight to X or Xiaohongshu.</p>
       </div>
 
       <div class="autopsy-shell">
+        <div class="disclaimer-box" data-i18n="audit_disclaimer">
+          <strong>Notice:</strong> Audits, defect reports, and ratings shown here come from third-party public sources categorized via benchmarkradar.ai. They are <strong>not our audits</strong> and <strong>do not represent our views</strong>. We do not rate or grade benchmarks—we only categorize and index existing published ratings and catalog metadata.
+        </div>
         <div class="search-bar-row">
           <input id="autopsySearch" class="search-input" type="search" placeholder="Search 3,788 benchmarks (e.g., SWE-Bench Verified, Humanity's Last Exam, Terminal-Bench, ForecastBench)...">
           <button id="randomBtn" class="btn btn-dark" type="button" data-i18n="btn_random">Random Autopsy</button>
@@ -126,7 +129,7 @@
       <div class="sec-head">
         <div class="sec-num" data-i18n="s2_num">02 / Case Files &amp; The Repression Hypothesis</div>
         <h2 data-i18n="s2_title">The Benchmark Graveyard &amp; Why Even Conan Checks the CCTV</h2>
-        <p data-i18n="s2_desc">Every flagship leaderboard follows the same arc: Measure &rarr; Target &rarr; Meme &rarr; Husk. Every tombstone below links directly to its primary audit.</p>
+        <p data-i18n="s2_desc">Every tombstone below categorizes a published third-party audit or maintainer notice (linked directly to its primary source). These are not our own audits or ratings and do not represent our views—we only organize published reports.</p>
       </div>
 
       <div class="graveyard-grid" id="graveyardGrid"></div>
@@ -358,8 +361,11 @@
       <a href="https://ai-benchmark-book.com" target="_blank" rel="noopener">ai-benchmark-book.com</a>
       <a href="mailto:k@benchmark-radar.org">k@benchmark-radar.org</a>
     </div>
-    <div>
+    <div style="margin-bottom:6px;">
       &copy; 2026 Koutian Wu, Weihao Liu, Jiajun Xu. Code under MIT; manuscript &amp; editorial content under CC BY-NC-SA 4.0. Source: <a href="https://benchmarkradar.ai" target="_blank" rel="noopener">benchmarkradar.ai</a> (v0.18.0 &amp; 150-day discovery snapshots through 2026-12-26).
+    </div>
+    <div style="font-size:0.78rem;color:var(--ink-muted);" data-i18n="footer_disclaimer">
+      Disclaimer: Third-party audits and ratings indexed on this site are not our audits and do not represent our views. We do not rate or grade benchmarks; we only categorize and index published ratings and structural metadata.
     </div>
   </div>
 </footer>
