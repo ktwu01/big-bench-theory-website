@@ -52,7 +52,7 @@ CURATED_AUDITS = {
     "aime": {
         "flag": "0/1 PROTOCOL REPEAT; 2.1 MO LIFESPAN",
         "note": "99.2% raw best never repeats under a fixed protocol (best repeated series: 79.8%); AIME 2025 saturated in 2.1 months.",
-        "url": "https://github.com/ktwu01/benchmark-half-life-paper",
+        "url": "https://benchmarkradar.ai/",
         "stage": "HUSK",
     },
     "osworld": {
