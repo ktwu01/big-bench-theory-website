@@ -188,7 +188,7 @@
       en: "Saturated in just 2.1 months (vs. 38.3 months for MATH). Its 99.2% headline raw best never repeats under a fixed protocol; the best repeated protocol series sits at 79.8%.",
       zh: "仅 2.1 个月即被刷穿（早年 MATH 撑了 38.3 个月）。99.2% 最高分在固定协议下 0 次复现，同协议最高仅 79.8%。",
       stat: "2.1 mo lifespan · 0 repeats",
-      url: "https://github.com/ktwu01/benchmark-half-life-paper",
+      url: "https://benchmarkradar.ai/",
     },
     {
       eyebrow: "EPOCH AUDIT: FLAWED · AUG 2026",
@@ -206,7 +206,7 @@
       en: "Across AIME, Arena-Hard, DeepSearchQA, HMMT, MATH-500, MathVision, SWE-bench Verified, and tau2-bench (95.0%–99.3% raw bests), 0 of 8 raw bests repeat under a fixed protocol.",
       zh: "审计 8 个冲破 95%–99.3% 的明星榜：在锁定同一评测协议后，0/8 的最高分可复现，其中 4 个连一条跨日期重复曲线都没有。",
       stat: "0 / 8 repeat under fixed protocol",
-      url: "https://github.com/ktwu01/benchmark-half-life-paper",
+      url: "https://benchmarkradar.ai/",
     },
   ];
 
