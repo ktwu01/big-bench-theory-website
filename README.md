@@ -1,13 +1,13 @@
 # Big Bench Theory Website (`bigbenchtheory.com`)
 
-Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them** by Koutian Wu (Benchmark Radar), Weihao Liu (University of Michigan), and Jiajun Xu (MedArise, Inc.).
+Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them** by Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), and Jiajun Xu (MedArise, Inc.).
 
 - **Live domain:** <https://bigbenchtheory.com>
 - **Media Coverage / Press Inquiries:** Koutian Wu (`k@benchmark-radar.org`)
-- **Stack:** Zero-dependency plain HTML + CSS + vanilla JS + static JSON (`data/autopsy-index.json`, 3,788 merged Benchmark Radar records).
+- **Stack:** Zero-dependency plain HTML + CSS + vanilla JS + static JSON (`data/autopsy-index.json`, 3,788 merged benchmarkradar.ai records).
 
 ## Interactive Features
-1. **The Benchmark Autopsy:** Instant search over 3,788 merged Benchmark Radar records with BFE levels, primary-source audit flags, verdict stamps, and 1200×630 PNG share-card download.
+1. **The Benchmark Autopsy:** Instant search over 3,788 merged benchmarkradar.ai records with BFE levels, primary-source audit flags, verdict stamps, and 1200×630 PNG share-card download.
 2. **The Benchmark Graveyard & Conan CCTV Banner:** Primary-source case files of retired/flawed flagship leaderboards plus the four predictions of the Repression & Conan Meme hypothesis.
 3. **Goodhart Cost-Inversion Simulator:** Live SVG plot of marginal cost per trustworthy bit vs. direct workflow evaluation with stakes, defect-rate, and API-cost sliders.
 4. **2027–2028 Public Falsification Bet:** Five quantitative criteria that would falsify the paper's thesis by December 2028.

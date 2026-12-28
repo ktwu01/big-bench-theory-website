@@ -18,7 +18,7 @@
       btn_pdf: "Paper PDF",
       hero_kicker: "Empirical Audit · 43,264 Artifacts · 4,146 Catalog Benchmarks · 1,335 Repos",
       hero_title: "Benchmarks were supposed to make evaluation cheap. Now they cost more than reality—and Goodhart ate the signal.",
-      hero_lead: "Silicon Valley celebrates a “Big Bench Theory” backed by $20B data-vendor valuations. Our schema-stratified audit of the Benchmark Radar ecosystem shows the bargain has inverted: most AI benchmarks today are operationally useless, abandoned within days, fractured across incomparable protocols, or trapped below known-answer ceilings.",
+      hero_lead: "Silicon Valley celebrates a “Big Bench Theory” backed by $20B data-vendor valuations. Our schema-stratified audit of the benchmarkradar.ai ecosystem shows the bargain has inverted: most AI benchmarks today are operationally useless, abandoned within days, fractured across incomparable protocols, or trapped below known-answer ceilings.",
       cta_autopsy: "Run a Benchmark Autopsy ↓",
       cta_pdf: "Read Full Paper (25 pp. PDF)",
       cta_receipt: "Print an Eval Receipt",
@@ -33,7 +33,7 @@
       kpi4_s: "15 of 1,238 score-catalog records",
       s1_num: "01 / Interactive Forensic Tool",
       s1_title: "The Benchmark Autopsy: Check Any Benchmark in 1 Second",
-      s1_desc: "Search all 3,788 merged Benchmark Radar catalog records (v0.18.0 + BFE 1.1 model-card levels + primary-source defect audits). Export a 1200×630 forensic share card straight to X or Xiaohongshu.",
+      s1_desc: "Search all 3,788 merged benchmarkradar.ai catalog records (v0.18.0 + BFE 1.1 model-card levels + primary-source defect audits). Export a 1200×630 forensic share card straight to X or Xiaohongshu.",
       btn_random: "Random Autopsy",
       s2_num: "02 / Case Files & The Repression Hypothesis",
       s2_title: "The Benchmark Graveyard & Why Even Conan Checks the CCTV",
@@ -68,7 +68,7 @@
       btn_cp_receipt: "Copy Markdown for README",
       s6_num: "06 / Reproducible Paper Figures",
       s6_title: "The Data Behind the Paper",
-      s6_desc: "Every figure below is generated directly from locked Benchmark Radar datasets by scripts/analyze_radar_corpus.py and scripts/generate_figures.py.",
+      s6_desc: "Every figure below is generated directly from locked benchmarkradar.ai datasets by scripts/analyze_radar_corpus.py and scripts/generate_figures.py.",
       s7_num: "07 / Press, Citation & Ecosystem",
       s7_title: "Media Coverage & Press Inquiries",
       s7_desc: "Journalists, podcast hosts, newsletter editors, and enterprise evaluation leads are welcome to cite our derived aggregates, reproduce any figure, or request commentary.",
@@ -88,7 +88,7 @@
       btn_pdf: "论文 PDF",
       hero_kicker: "实证审计 · 43,264 条发现记录 · 4,146 个目录榜 · 1,335 个代码仓库",
       hero_title: "Benchmark 本是为了让评测变便宜。如今它比真实评测更贵——而 Goodhart 定律已经吃光了信号。",
-      hero_lead: "硅谷热捧「大 Bench 理论」与 200 亿美元数据独角兽，但我们对 Benchmark Radar 全量生态的分层实证审计表明：原始契约已经彻底反转。今天绝大多数 AI Benchmark 在操作层面已经失效——发完即弃坑、协议互不兼容、或是永远停留在已知答案的小测验里。",
+      hero_lead: "硅谷热捧「大 Bench 理论」与 200 亿美元数据独角兽，但我们对 benchmarkradar.ai 全量生态的分层实证审计表明：原始契约已经彻底反转。今天绝大多数 AI Benchmark 在操作层面已经失效——发完即弃坑、协议互不兼容、或是永远停留在已知答案的小测验里。",
       cta_autopsy: "给任意榜单做尸检 ↓",
       cta_pdf: "阅读完整论文 (25页 PDF)",
       cta_receipt: "生成 7 字段评测小票",
@@ -103,7 +103,7 @@
       kpi4_s: "1,238 个有分榜中仅 15 个存活",
       s1_num: "01 / 真实数据互动工具",
       s1_title: "Benchmark 尸检搜索机：1 秒看穿任意榜单",
-      s1_desc: "检索全部 3,788 个合并去重后的 Benchmark Radar 目录记录（含 v0.18.0、BFE 1.1 层级与一手坏题审计）。一键导出 1200×630 分享卡片发 X / 小红书。",
+      s1_desc: "检索全部 3,788 个合并去重后的 benchmarkradar.ai 目录记录（含 v0.18.0、BFE 1.1 层级与一手坏题审计）。一键导出 1200×630 分享卡片发 X / 小红书。",
       btn_random: "随机抽一个尸检",
       s2_num: "02 / 翻车档案与压抑假说",
       s2_title: "知名榜单墓碑墙 & 为什么柯南来了也得看监控",
@@ -138,7 +138,7 @@
       btn_cp_receipt: "复制 Markdown 贴 README",
       s6_num: "06 / 可复现论文图表",
       s6_title: "论文核心实证数据",
-      s6_desc: "以下全部图表均由 scripts/analyze_radar_corpus.py 与 scripts/generate_figures.py 直接基于 Benchmark Radar 锁定数据集生成。",
+      s6_desc: "以下全部图表均由 scripts/analyze_radar_corpus.py 与 scripts/generate_figures.py 直接基于 benchmarkradar.ai 锁定数据集生成。",
       s7_num: "07 / 媒体报道、引用与生态矩阵",
       s7_title: "媒体报道与采访联系 (Media Coverage)",
       s7_desc: "欢迎媒体记者、播客主理人、行业通讯与企业评测负责人直接引用本研究数据、复现图表或约稿访谈。",
@@ -172,10 +172,10 @@
       eyebrow: "CHURN COLLAPSE · 2024–2026",
       eyebrowZh: "采纳率归零 · 2024–2026",
       name: "LiveCodeBench",
-      en: "Fell from 63% of frontier developer model reports in 2024–2025 to 0% in Q4 2026 across Benchmark Radar's 121-card registry—breaking longitudinal comparisons.",
-      zh: "在 Benchmark Radar 追踪的 121 份前沿模型报告中，引用率从 2024–2025 年的 63% 断崖跌至 2026 Q4 的 0%。",
+      en: "Fell from 63% of frontier developer model reports in 2024–2025 to 0% in Q4 2026 across benchmarkradar.ai's 121-card registry—breaking longitudinal comparisons.",
+      zh: "在 benchmarkradar.ai 追踪的 121 份前沿模型报告中，引用率从 2024–2025 年的 63% 断崖跌至 2026 Q4 的 0%。",
       stat: "63% → 0% of model reports",
-      url: "https://benchmark-radar.org/",
+      url: "https://benchmarkradar.ai/",
     },
     {
       eyebrow: "SPEED-RUN SATURATION · 2025",
@@ -432,12 +432,12 @@
            <strong>${lang === "en" ? "Automated Structural Check:" : "自动化结构体检："}</strong>
            ${
              it.v === "PAPER-ONLY"
-               ? (lang === "en" ? "Paper-only record in Radar catalog: no linked code repository, no linked dataset, and zero reported scores." : "Radar 目录中为纯论文记录：无代码仓库、无数据集链接、0 条评测分数。")
+               ? (lang === "en" ? "Paper-only record in benchmarkradar.ai catalog: no linked code repository, no linked dataset, and zero reported scores." : "benchmarkradar.ai 目录中为纯论文记录：无代码仓库、无数据集链接、0 条评测分数。")
                : it.v === "HUSK"
                ? (lang === "en" ? "Verified top score has crossed the 75% saturation line—rank gaps among frontier models shrink into noise." : "已验证最高分突破 75% 饱和线，前沿模型差距进入噪声区间。")
                : it.v === "SURVIVOR"
                ? (lang === "en" ? "Passes basic comparability checks (>=10 models, verified % scale, <75% top score). Still verify raw traces before deployment." : "通过基础可比性检查（>=10模型、已验证百分制、<75%未饱和），但落地前仍需人工抽查 Trace。")
-               : (lang === "en" ? "Sparse or unverified public score matrix in Benchmark Radar v0.18.0; inspect primary source and raw traces before relying on scores." : "在 Benchmark Radar v0.18.0 中分数稀疏或缺少已验证协议；引用前请核查原始出处与 Trace。")
+               : (lang === "en" ? "Sparse or unverified public score matrix in benchmarkradar.ai (v0.18.0); inspect primary source and raw traces before relying on scores." : "在 benchmarkradar.ai (v0.18.0) 中分数稀疏或缺少已验证协议；引用前请核查原始出处与 Trace。")
            }
          </div>`;
 
@@ -445,7 +445,7 @@
       <div class="dossier-top">
         <div>
           <h3 class="dossier-title">${escapeHtml(it.n)}</h3>
-          <div class="dossier-sub">Source: ${escapeHtml(it.s || "catalog")} · Year: ${it.y || "unknown"} · ${escapeHtml(it.sub || "general")} · ${escapeHtml(it.int || "single_turn")}</div>
+          <div class="dossier-sub">Source: benchmarkradar.ai (${escapeHtml(it.s || "catalog")}) · Year: ${it.y || "unknown"} · ${escapeHtml(it.sub || "general")} · ${escapeHtml(it.int || "single_turn")}</div>
         </div>
         <div class="stamp ${stampClass}">${escapeHtml(it.v)}</div>
       </div>
@@ -458,7 +458,7 @@
       <div class="dossier-actions">
         <button class="btn btn-sm btn-primary" id="dlAutopsyCard" type="button">${lang === "en" ? "Download Share Card (PNG)" : "下载尸检分享图 (PNG)"}</button>
         <button class="btn btn-sm" id="cpAutopsyPost" type="button">${lang === "en" ? "Copy Post for X" : "复制分享文案"}</button>
-        <a class="btn btn-sm" href="https://benchmark-radar.org/?q=${encodeURIComponent(it.n)}" target="_blank" rel="noopener">${lang === "en" ? "Inspect on Benchmark Radar ↗" : "去 Benchmark Radar 查全量 ↗"}</a>
+        <a class="btn btn-sm" href="https://benchmarkradar.ai/?q=${encodeURIComponent(it.n)}" target="_blank" rel="noopener">${lang === "en" ? "Inspect on benchmarkradar.ai ↗" : "去 benchmarkradar.ai 查全量 ↗"}</a>
       </div>`;
 
     document.getElementById("dlAutopsyCard").addEventListener("click", () => downloadAutopsyPng(it));
@@ -502,7 +502,7 @@
 
     ctx.fillStyle = "#52504a";
     ctx.font = "24px monospace";
-    ctx.fillText(`Source: ${it.s || "catalog"}  |  Year: ${it.y || "unknown"}  |  Domain: ${it.sub || "general"}  |  ${it.bfe ? "BFE " + it.bfe : "BFE n/a"}`, 62, 212);
+    ctx.fillText(`Source: benchmarkradar.ai (${it.s || "catalog"})  |  Year: ${it.y || "unknown"}  |  Domain: ${it.sub || "general"}  |  ${it.bfe ? "BFE " + it.bfe : "BFE n/a"}`, 62, 212);
 
     const boxes = [
       ["MODELS SCORED", it.m ? String(it.m) : "0"],
@@ -526,12 +526,12 @@
 
     ctx.fillStyle = "#141413";
     ctx.font = "25px sans-serif";
-    const note = it.af ? `${it.af}: ${it.an || ""}` : "Check raw traces before trusting any leaderboard score. Audited on Benchmark Radar v0.18.0.";
+    const note = it.af ? `${it.af}: ${it.an || ""}` : "Check raw traces before trusting any leaderboard score. Source: benchmarkradar.ai (v0.18.0).";
     wrapText(ctx, note, 62, 434, 1076, 34, 3);
 
     ctx.fillStyle = "#1a5ca8";
     ctx.font = "bold 22px monospace";
-    ctx.fillText("bigbenchtheory.com  ·  Wu, Liu, Xu (2026)  ·  Data: Benchmark Radar", 62, 576);
+    ctx.fillText("bigbenchtheory.com  ·  Wu, Liu, Xu (2026)  ·  Source: benchmarkradar.ai", 62, 576);
 
     const a = document.createElement("a");
     a.download = `autopsy-${it.n.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
@@ -849,10 +849,10 @@
     document.getElementById("copyPressKit").addEventListener("click", () => {
       const fact = [
         "BIG BENCH THEORY — PRESS FACT SHEET (https://bigbenchtheory.com)",
-        "Authors: Koutian Wu (Benchmark Radar), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)",
+        "Authors: Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)",
         "Press Contact: Koutian Wu <k@benchmark-radar.org>",
         "",
-        "Key Verified Findings (Benchmark Radar v0.18.0 & 150-day live snapshots through 2026-12-26):",
+        "Key Verified Findings (Source: benchmarkradar.ai, v0.18.0 & 150-day live snapshots through 2026-12-26):",
         "• 43,264 unique AI benchmark/eval/dataset artifacts (79,036 obs.); 99.8% single-source; >10,000/month in Oct & Dec 2026.",
         "• Material-indexing catalogs (n=2,908): 55.6% lack code, 86.0% lack datasets, 61.2% of Claire Radar papers are paper-only.",
         "• GitHub repo health (n=1,335; 1,261 dated): 10.0% dead 404 or placeholder shells, 34.6% one-day repos, 83.5% stop updating within 30 days (median 2.0 days).",
