@@ -18,7 +18,7 @@ Online AI hype promotes a "Big Bench Theory"—the promise that building benchma
 
 ## Links
 - Interactive Site: https://bigbenchtheory.com
-- Paper PDF: https://bigbenchtheory.com/assets/paper.pdf
+- Paper (alphaXiv): https://www.alphaxiv.org/abs/2612.big-bench-theory
 - Source (benchmarkradar.ai): https://benchmarkradar.ai
 - Benchmarks' First Exam: https://benchmarkfirstexam.com
 - Understanding AI Benchmarks Book: https://ai-benchmark-book.com

@@ -3,6 +3,7 @@
 Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them** by Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), and Jiajun Xu (MedArise, Inc.).
 
 - **Live domain:** <https://bigbenchtheory.com>
+- **Paper repository (private):** <https://github.com/ktwu01/big-bench-theory-paper>
 - **Media Coverage / Press Inquiries:** Koutian Wu (`k@benchmark-radar.org`)
 - **Stack:** Zero-dependency plain HTML + CSS + vanilla JS + static JSON (`data/autopsy-index.json`, 3,788 merged benchmarkradar.ai records).
 - **Disclaimer:** External audits, defect reports, and ratings surfaced on this site are compiled from published third-party sources via `benchmarkradar.ai`. They are **not our audits** and **do not represent our views**; we do not rate or grade benchmarks—we only categorize and index existing published ratings and structural metadata.
@@ -13,7 +14,7 @@ Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benc
 3. **Goodhart Cost-Inversion Simulator:** Live SVG plot of marginal cost per trustworthy bit vs. direct workflow evaluation with stakes, defect-rate, and API-cost sliders.
 4. **2027–2028 Public Falsification Bet:** Five quantitative criteria that would falsify the paper's thesis by December 2028.
 5. **7-Field Evaluation Receipt Generator:** Thermal-receipt preview with PNG download and Markdown copy for model cards and READMEs.
-6. **Bilingual EN / 中文 toggle**, **Paper Figures gallery**, **Media Coverage / Press Fact Sheet**, and **Paper PDF** (`assets/paper.pdf`).
+6. **Bilingual EN / 中文 toggle**, **Paper Figures gallery**, **Media Coverage / Press Fact Sheet**, and a **Paper** link to alphaXiv (<https://www.alphaxiv.org/abs/2612.big-bench-theory>).
 
 ## Local Preview
 
