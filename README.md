@@ -1,6 +1,6 @@
 # Big Bench Theory Website (`bigbenchtheory.com`)
 
-Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them** by Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), and Jiajun Xu (MedArise, Inc.).
+Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them** by Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.), Xuan Zhang (National University of Singapore), Xinmei Yang (Harvard University), and Xinye Li (The Chinese University of Hong Kong).
 
 - **Live domain:** <https://bigbenchtheory.com>
 - **Paper repository (private):** <https://github.com/ktwu01/big-bench-theory-paper>

@@ -1,7 +1,7 @@
 # Big Bench Theory (https://bigbenchtheory.com)
 
 > An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them
-> Authors: Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)
+> Authors: Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.), Xuan Zhang (National University of Singapore), Xinmei Yang (Harvard University), Xinye Li (The Chinese University of Hong Kong)
 > Media & Press Contact: Koutian Wu <k@benchmark-radar.org>
 > Disclaimer: External audits and ratings indexed on this site are compiled from published third-party sources (via benchmarkradar.ai). They are not our audits and do not represent our views. We do not rate or grade benchmarks—we only categorize and index existing published ratings and catalog metadata.
 
