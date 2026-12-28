@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Big Bench Theory — Why Most AI Benchmarks Are Useless &amp; What Replaces Them</title>
+  <meta name="description" content="Empirical audit of 43,264 AI benchmark artifacts, 4,146 catalog records, and 1,335 GitHub repositories. Interactive benchmark autopsy, graveyard, Goodhart simulator, evaluation receipt generator, and 2027-2028 falsification bet.">
+  <meta property="og:title" content="Big Bench Theory: Benchmarks Are Messed Up">
+  <meta property="og:description" content="43,264 benchmark artifacts audited. 83.5% of repos stop updating within 30 days. 68.1% of model-card protocol strata are singletons. Only 1.2% pass basic comparability checks. Inspect any benchmark yourself.">
+  <meta property="og:url" content="https://bigbenchtheory.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bigbenchtheory.com/assets/fig2-weakness-prevalence.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://bigbenchtheory.com/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#top">
+      <span>Big Bench Theory</span>
+      <span class="brand-tag">2026 Audit</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#autopsy" data-i18n="nav_autopsy">Autopsy</a>
+      <a href="#graveyard" data-i18n="nav_graveyard">Graveyard</a>
+      <a href="#simulator" data-i18n="nav_sim">Goodhart Sim</a>
+      <a href="#bet" data-i18n="nav_bet">2028 Bet</a>
+      <a href="#receipt" data-i18n="nav_receipt">Eval Receipt</a>
+      <a href="#evidence" data-i18n="nav_evidence">Figures</a>
+      <a href="#media" data-i18n="nav_media">Media</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-sm btn-primary" href="assets/paper.pdf" target="_blank" rel="noopener" data-i18n="btn_pdf">Paper PDF</a>
+      <button id="langBtn" class="btn lang-toggle" type="button">中文</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker" data-i18n="hero_kicker">Empirical Audit &middot; 43,264 Artifacts &middot; 4,146 Catalog Benchmarks &middot; 1,335 Repos</div>
+      <h1 data-i18n="hero_title">Benchmarks were supposed to make evaluation cheap. Now they cost more than reality—and Goodhart ate the signal.</h1>
+      <p class="lead" data-i18n="hero_lead">
+        Silicon Valley celebrates a &ldquo;Big Bench Theory&rdquo; backed by $20B data-vendor valuations. Our schema-stratified audit of the Benchmark Radar ecosystem shows the bargain has inverted: most AI benchmarks today are operationally useless, abandoned within days, fractured across incomparable protocols, or trapped below known-answer ceilings.
+      </p>
+      <p class="authors-line">
+        <strong>Koutian Wu</strong> <span>(Benchmark Radar)</span> &middot;
+        <strong>Weihao Liu</strong> <span>(University of Michigan)</span> &middot;
+        <strong>Jiajun Xu</strong> <span>(MedArise, Inc.)</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#autopsy" data-i18n="cta_autopsy">Run a Benchmark Autopsy &darr;</a>
+        <a class="btn btn-dark" href="assets/paper.pdf" target="_blank" rel="noopener" data-i18n="cta_pdf">Read Full Paper (25 pp. PDF)</a>
+        <a class="btn" href="#receipt" data-i18n="cta_receipt">Print an Eval Receipt</a>
+        <button class="btn" id="copyBibTop" type="button" data-i18n="cta_bib">Copy BibTeX</button>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-cell">
+          <div class="kpi-num ink">43,264</div>
+          <div class="kpi-label" data-i18n="kpi1_l">Unique discovery artifacts</div>
+          <div class="kpi-sub" data-i18n="kpi1_s">150 days &middot; 99.8% single-source</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-num">83.5%</div>
+          <div class="kpi-label" data-i18n="kpi2_l">Repos silent within 30 days</div>
+          <div class="kpi-sub" data-i18n="kpi2_s">n=1,261 &middot; median span: 2.0 days</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-num">68.1%</div>
+          <div class="kpi-label" data-i18n="kpi3_l">Singleton protocol strata</div>
+          <div class="kpi-sub" data-i18n="kpi3_s">2,943 scores &middot; 0/8 headline repeats</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-num">1.2%</div>
+          <div class="kpi-label" data-i18n="kpi4_l">Pass 4 basic score checks</div>
+          <div class="kpi-sub" data-i18n="kpi4_s">15 of 1,238 score-catalog records</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOL 1: BENCHMARK AUTOPSY -->
+  <section id="autopsy">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s1_num">01 / Interactive Forensic Tool</div>
+        <h2 data-i18n="s1_title">The Benchmark Autopsy: Check Any Benchmark in 1 Second</h2>
+        <p data-i18n="s1_desc">Search all 3,788 merged Benchmark Radar catalog records (v0.18.0 + BFE 1.1 model-card levels + primary-source defect audits). Export a 1200&times;630 forensic share card straight to X or Xiaohongshu.</p>
+      </div>
+
+      <div class="autopsy-shell">
+        <div class="search-bar-row">
+          <input id="autopsySearch" class="search-input" type="search" placeholder="Search 3,788 benchmarks (e.g., SWE-Bench Verified, Humanity's Last Exam, Terminal-Bench, ForecastBench)...">
+          <button id="randomBtn" class="btn btn-dark" type="button" data-i18n="btn_random">Random Autopsy</button>
+        </div>
+        <div class="quick-pills" id="quickPills">
+          <button class="pill" data-q="SWE-Bench Verified">SWE-Bench Verified</button>
+          <button class="pill" data-q="SWE-Bench Pro">SWE-Bench Pro</button>
+          <button class="pill" data-q="Humanity's Last Exam">Humanity's Last Exam</button>
+          <button class="pill" data-q="Terminal-Bench">Terminal-Bench</button>
+          <button class="pill" data-q="LiveCodeBench">LiveCodeBench</button>
+          <button class="pill" data-q="AIME 2025">AIME 2025</button>
+          <button class="pill" data-q="OSWorld">OSWorld</button>
+          <button class="pill" data-q="GPQA Diamond">GPQA Diamond</button>
+          <button class="pill" data-q="ForecastBench">ForecastBench</button>
+        </div>
+
+        <div class="autopsy-grid">
+          <div class="results-list" id="resultsList" aria-label="Matching benchmarks"></div>
+          <div class="dossier-card" id="dossierCard">
+            <div style="color:var(--ink-muted);font-family:var(--mono);font-size:0.85rem;">Loading 3,788 Benchmark Radar records...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: THE BENCHMARK GRAVEYARD + CONAN MEME -->
+  <section id="graveyard">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s2_num">02 / Case Files &amp; The Repression Hypothesis</div>
+        <h2 data-i18n="s2_title">The Benchmark Graveyard &amp; Why Even Conan Checks the CCTV</h2>
+        <p data-i18n="s2_desc">Every flagship leaderboard follows the same arc: Measure &rarr; Target &rarr; Meme &rarr; Husk. Every tombstone below links directly to its primary audit.</p>
+      </div>
+
+      <div class="graveyard-grid" id="graveyardGrid"></div>
+
+      <div class="conan-banner">
+        <h3 data-i18n="conan_title">Don&rsquo;t stare at the 96% locked-room score. Pull the CCTV tape—open the traces.</h3>
+        <p data-i18n="conan_desc">
+          Plain Goodhart&rsquo;s law explains why scores rot, not why mathematically sophisticated labs keep raising billions on debunked leaderboards. Our <strong>Repression &amp; Conan Meme</strong> hypothesis frames public benchmarks as institutional repression: the field suppresses messy, expensive human judgment (&ldquo;is this model actually useful?&rdquo;) into a clean number, and the repressed returns as compulsive benchmaxxing—locked-room alibis that collapse the instant someone inspects the surveillance tape (raw execution traces). Unlike plain Goodhart, it predicts four distinct pathologies:
+        </p>
+        <div class="pred-grid">
+          <div class="pred-card">
+            <strong data-i18n="p1_t">1. Zombie Persistence</strong>
+            <span data-i18n="p1_d">Debunked boards linger in VC decks and 61% single-lab launch charts for anxiety reduction, not measurement.</span>
+          </div>
+          <div class="pred-card">
+            <strong data-i18n="p2_t">2. Symptom Substitution</strong>
+            <span data-i18n="p2_d">When one quiz breaks, the field clones another L0&ndash;L2 quiz (81.1% census) rather than facing L11&ndash;L12 judgment.</span>
+          </div>
+          <div class="pred-card">
+            <strong data-i18n="p3_t">3. Counter-Pressure Spend</strong>
+            <span data-i18n="p3_d">Billions poured into ban-lists and $2,000/item static keys—costing more than direct workflow evaluation.</span>
+          </div>
+          <div class="pred-card">
+            <strong data-i18n="p4_t">4. Trace Aversion</strong>
+            <span data-i18n="p4_d">Glaring grader bugs survive for months because raw trajectories shatter the clean numerical illusion.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOL 2: GOODHART COST-INVERSION SIMULATOR -->
+  <section id="simulator">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s3_num">03 / Interactive Economic Model (Section 2.2)</div>
+        <h2 data-i18n="s3_title">Goodhart Cost-Inversion Simulator</h2>
+        <p data-i18n="s3_desc">Drag the stakes, defect rate, and per-task API cost to see when a &ldquo;cheap shared public benchmark&rdquo; becomes strictly costlier per trustworthy bit than evaluating directly on your own private workflow.</p>
+      </div>
+
+      <div class="sim-grid">
+        <div>
+          <div class="slider-group">
+            <label><span data-i18n="sl_stakes">Leaderboard Stakes / Hype (S)</span><span id="valS">1.6</span></label>
+            <input id="slS" type="range" min="0.1" max="3.0" step="0.1" value="1.6">
+          </div>
+          <div class="slider-group">
+            <label><span data-i18n="sl_defect">Latent Item / Grader Defects (d)</span><span id="valD">30%</span></label>
+            <input id="slD" type="range" min="0" max="60" step="2" value="30">
+          </div>
+          <div class="slider-group">
+            <label><span data-i18n="sl_cost">Eval Run Cost ($/task)</span><span id="valC">$105</span></label>
+            <input id="slC" type="range" min="5" max="250" step="5" value="105">
+          </div>
+
+          <div class="sim-readouts">
+            <div class="sim-box">
+              <div class="k" data-i18n="ro_hl">Effective Half-Life t&#x2081;/&#x2082;</div>
+              <div class="v" id="outHL">3.8 mo</div>
+            </div>
+            <div class="sim-box">
+              <div class="k" data-i18n="ro_ts">Inversion Crossing t*</div>
+              <div class="v" id="outTstar">4.2 mo</div>
+            </div>
+          </div>
+          <div id="simAlert" class="sim-alert"></div>
+        </div>
+
+        <div class="sim-svg-wrap">
+          <svg id="simSvg" viewBox="0 0 620 310" role="img" aria-label="Goodhart cost per bit inversion curve"></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: 2027-2028 FALSIFICATION BET -->
+  <section id="bet">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s4_num">04 / Public Accountability (Section 6.2)</div>
+        <h2 data-i18n="s4_title">The 2027&ndash;2028 Public Falsification Bet</h2>
+        <p data-i18n="s4_desc">A critique that cannot be falsified is dogma. If <strong>three or more</strong> of these five measurable thresholds flip by December 2028, we will publicly concede our thesis on this page.</p>
+      </div>
+      <div class="bet-list" id="betList"></div>
+    </div>
+  </section>
+
+  <!-- TOOL 3: 7-FIELD EVALUATION RECEIPT -->
+  <section id="receipt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s5_num">05 / Post-Benchmark Standard (Section 6.1)</div>
+        <h2 data-i18n="s5_title">Print a 7-Field Evaluation Receipt</h2>
+        <p data-i18n="s5_desc">Stop posting naked percentages. Generate a machine-readable thermal receipt for your model card, paper appendix, or X launch thread—complete with BFE ceiling, locked protocol hash, cost denominator, trace link, and COI disclosure.</p>
+      </div>
+
+      <div class="receipt-grid">
+        <div class="receipt-form">
+          <div class="rf-field full" style="flex-direction:row;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-sm btn-dark" type="button" id="presetHonest" data-i18n="pr_honest">Load &ldquo;Honest Eval&rdquo; Preset</button>
+            <button class="btn btn-sm" type="button" id="presetHype" data-i18n="pr_hype">Load &ldquo;Typical Launch Chart&rdquo; Preset</button>
+          </div>
+          <div class="rf-field">
+            <label>Model / System</label>
+            <input id="rModel" value="Acme-Coder-v2">
+          </div>
+          <div class="rf-field">
+            <label>Benchmark &amp; Score</label>
+            <input id="rBench" value="Private-PR-Eval: 64.0% (32/50)">
+          </div>
+          <div class="rf-field">
+            <label>1. BFE Structural Level</label>
+            <select id="rBfe">
+              <option value="L10 (Live world-resolved, cutoff locked)">L10 (Live world-resolved)</option>
+              <option value="L5 (Paid professional deliverable)">L5 (Whole job deliverable)</option>
+              <option value="L3 (Real repo coding, unit tests)" selected>L3 (Real repo coding)</option>
+              <option value="L2 (Expert closed-key quiz)">L2 (Expert closed-key quiz)</option>
+              <option value="L1 (General closed-key quiz)">L1 (General closed-key quiz)</option>
+              <option value="UNDISCLOSED (Red Flag)">UNDISCLOSED</option>
+            </select>
+          </div>
+          <div class="rf-field">
+            <label>2. Locked Protocol Hash</label>
+            <input id="rProto" value="harbor@v2.4 | cap=30 turns | pass@1">
+          </div>
+          <div class="rf-field">
+            <label>3. Actual Run Date</label>
+            <input id="rDate" value="2026-12-27">
+          </div>
+          <div class="rf-field">
+            <label>4. Audit &amp; Spec Authorship</label>
+            <input id="rAudit" value="Evaluator spec; 0/50 broken (audited)">
+          </div>
+          <div class="rf-field">
+            <label>5. Uncertainty Interval</label>
+            <input id="rCI" value="95% Wilson CI [50.1%, 75.9%]">
+          </div>
+          <div class="rf-field">
+            <label>6. Full Cost Denominator</label>
+            <input id="rCost" value="$1.42 / task | 4.8 min wall-clock">
+          </div>
+          <div class="rf-field full">
+            <label>7. Raw Trace URL &amp; COI Disclosure</label>
+            <input id="rTrace" value="https://example.org/traces/run-42 | No vendor data sales">
+          </div>
+          <div class="rf-field full" style="flex-direction:row;gap:8px;flex-wrap:wrap;margin-top:4px;">
+            <button class="btn btn-primary" type="button" id="downloadReceiptPng" data-i18n="btn_dl_receipt">Download PNG Receipt</button>
+            <button class="btn" type="button" id="copyReceiptMd" data-i18n="btn_cp_receipt">Copy Markdown for README</button>
+          </div>
+        </div>
+
+        <div class="thermal-paper" id="receiptPreview"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: EMPIRICAL EVIDENCE FIGURES -->
+  <section id="evidence">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s6_num">06 / Reproducible Paper Figures</div>
+        <h2 data-i18n="s6_title">The Data Behind the Paper</h2>
+        <p data-i18n="s6_desc">Every figure below is generated directly from locked Benchmark Radar datasets by <code>scripts/analyze_radar_corpus.py</code> and <code>scripts/generate_figures.py</code>.</p>
+      </div>
+      <div class="fig-tabs" id="figTabs">
+        <button class="fig-tab active" data-fig="fig2">Fig 2: Weakness Prevalence</button>
+        <button class="fig-tab" data-fig="fig1">Fig 1: 43k Corpus Growth</button>
+        <button class="fig-tab" data-fig="fig3">Fig 3: Lorenz &amp; 30-Day Cliff</button>
+        <button class="fig-tab" data-fig="fig4">Fig 4: Saturation &amp; 0/8 Repeat</button>
+        <button class="fig-tab" data-fig="fig5">Fig 5: Economic Inversion</button>
+      </div>
+      <div class="fig-stage">
+        <img id="figImg" src="assets/fig2-weakness-prevalence.png" alt="Empirical weakness prevalence across native denominators">
+        <p id="figCap" class="fig-caption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: MEDIA COVERAGE & CITATION -->
+  <section id="media">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num" data-i18n="s7_num">07 / Press, Citation &amp; Ecosystem</div>
+        <h2 data-i18n="s7_title">Media Coverage &amp; Press Inquiries</h2>
+        <p data-i18n="s7_desc">Journalists, podcast hosts, newsletter editors, and enterprise evaluation leads are welcome to cite our derived aggregates, reproduce any figure, or request commentary.</p>
+      </div>
+
+      <div class="media-grid">
+        <div class="media-box">
+          <h3 data-i18n="media_contact_h">Media &amp; Press Contact</h3>
+          <p style="margin:0;font-size:0.9rem;color:var(--ink-muted);" data-i18n="media_contact_p">
+            For interviews, data slices, embargoed briefings, or speaking requests on AI evaluation and the Big Bench era:
+          </p>
+          <div class="media-contact">
+            <strong>Koutian Wu</strong> (Benchmark Radar)<br>
+            Email: <a href="mailto:k@benchmark-radar.org">k@benchmark-radar.org</a><br>
+            Web: <a href="https://bigbenchtheory.com">bigbenchtheory.com</a> &middot; <a href="https://benchmark-radar.org">benchmark-radar.org</a>
+          </div>
+          <button class="btn btn-dark" type="button" id="copyPressKit" data-i18n="btn_press">Copy Press Fact Sheet (Key Numbers)</button>
+        </div>
+
+        <div class="media-box">
+          <h3 data-i18n="cite_h">Cite This Work</h3>
+          <pre class="bibtex-pre" id="bibBlock">@misc{wu2026bigbenchtheory,
+  title  = {Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them},
+  author = {Wu, Koutian and Liu, Weihao and Xu, Jiajun},
+  year   = {2026},
+  month  = dec,
+  note   = {Preprint draft; project page and reproducible audit at https://bigbenchtheory.com},
+  url    = {https://bigbenchtheory.com}
+}</pre>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-sm btn-primary" type="button" id="copyBibFoot" data-i18n="cta_bib">Copy BibTeX</button>
+            <a class="btn btn-sm" href="assets/paper.pdf" target="_blank" rel="noopener">Download Paper PDF</a>
+            <a class="btn btn-sm" href="https://github.com/ktwu01/big-bench-theory-website" target="_blank" rel="noopener">Website Repo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="eco-links">
+      <a href="https://bigbenchtheory.com"><strong>bigbenchtheory.com</strong></a>
+      <a href="https://benchmark-radar.org" target="_blank" rel="noopener">benchmark-radar.org</a>
+      <a href="https://benchmarkfirstexam.com" target="_blank" rel="noopener">benchmarkfirstexam.com</a>
+      <a href="https://ai-benchmark-book.com" target="_blank" rel="noopener">ai-benchmark-book.com</a>
+      <a href="mailto:k@benchmark-radar.org">k@benchmark-radar.org</a>
+    </div>
+    <div>
+      &copy; 2026 Koutian Wu, Weihao Liu, Jiajun Xu. Code under MIT; manuscript &amp; editorial content under CC BY-NC-SA 4.0. All corpus counts computed reproducibly from Benchmark Radar (v0.18.0 &amp; 150-day discovery snapshots through 2026-12-26).
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
