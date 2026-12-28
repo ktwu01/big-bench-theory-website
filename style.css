@@ -537,34 +537,43 @@ section { padding: 52px 0; border-bottom: 1px solid var(--rule); }
 .fig-stage img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
 .fig-caption { font-size: 0.88rem; color: var(--ink-muted); margin-top: 12px; }
 
-/* Media Coverage */
+/* Media Coverage & Citation (compact) */
+section.media-compact {
+  padding: 28px 0;
+}
 .media-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: 290px 1fr;
+  gap: 16px;
+  align-items: start;
 }
 .media-box {
   background: var(--surface);
-  border: 1.5px solid var(--ink);
-  padding: 22px;
+  border: 1px solid var(--rule-strong);
+  padding: 14px 16px;
 }
-.media-box h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.3rem; }
+.media-box h3 {
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
 .media-contact {
   font-family: var(--mono);
-  background: var(--paper);
-  border: 1px dashed var(--ink);
-  padding: 12px 14px;
-  margin: 12px 0 16px;
-  font-size: 0.86rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin: 0;
 }
 .bibtex-pre {
   background: var(--ink);
   color: #f4efe6;
-  padding: 14px;
+  padding: 12px 14px;
   font-family: var(--mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   overflow-x: auto;
-  margin: 12px 0;
+  margin: 0;
 }
 
 /* Footer */

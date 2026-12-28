@@ -70,13 +70,8 @@
       s6_num: "06 / Reproducible Paper Figures",
       s6_title: "The Data Behind the Paper",
       s6_desc: "Every figure below is generated directly from locked benchmarkradar.ai datasets by scripts/analyze_radar_corpus.py and scripts/generate_figures.py.",
-      s7_num: "07 / Press, Citation & Ecosystem",
-      s7_title: "Media Coverage & Press Inquiries",
-      s7_desc: "Journalists, podcast hosts, newsletter editors, and enterprise evaluation leads are welcome to cite our derived aggregates, reproduce any figure, or request commentary.",
-      media_contact_h: "Media & Press Contact",
-      media_contact_p: "For interviews, data slices, embargoed briefings, or speaking requests on AI evaluation and the Big Bench era:",
-      btn_press: "Copy Press Fact Sheet (Key Numbers)",
-      cite_h: "Cite This Work",
+      media_contact_h: "Media Coverage",
+      cite_h: "Citation",
       footer_disclaimer: "Disclaimer: Third-party audits and ratings indexed on this site are not our audits and do not represent our views. We do not rate or grade benchmarks; we only categorize and index published ratings and structural metadata.",
     },
     zh: {
@@ -142,13 +137,8 @@
       s6_num: "06 / 可复现论文图表",
       s6_title: "论文核心实证数据",
       s6_desc: "以下全部图表均由 scripts/analyze_radar_corpus.py 与 scripts/generate_figures.py 直接基于 benchmarkradar.ai 锁定数据集生成。",
-      s7_num: "07 / 媒体报道、引用与生态矩阵",
-      s7_title: "媒体报道与采访联系 (Media Coverage)",
-      s7_desc: "欢迎媒体记者、播客主理人、行业通讯与企业评测负责人直接引用本研究数据、复现图表或约稿访谈。",
-      media_contact_h: "媒体与采访联系",
-      media_contact_p: "如需采访、定制数据切片、行业报告合作或主题分享，请直接联系：",
-      btn_press: "一键复制媒体通稿核心数据",
-      cite_h: "学术引用 (BibTeX)",
+      media_contact_h: "Media Coverage",
+      cite_h: "学术引用",
       footer_disclaimer: "免责声明：本站索引的第三方审计与评级均非我们的审计，也不代表我们的看法。我们不负责对任何榜单评级，只负责归类既有公开评级与结构性元数据。",
     },
   };
@@ -859,24 +849,6 @@
         .then(() => toast(lang === "en" ? "Copied BibTeX!" : "已复制 BibTeX！"));
     };
     document.getElementById("copyBibTop").addEventListener("click", copyBib);
-    document.getElementById("copyBibFoot").addEventListener("click", copyBib);
-
-    document.getElementById("copyPressKit").addEventListener("click", () => {
-      const fact = [
-        "BIG BENCH THEORY — PRESS FACT SHEET (https://bigbenchtheory.com)",
-        "Authors: Koutian Wu (benchmarkradar.ai), Weihao Liu (University of Michigan), Jiajun Xu (MedArise, Inc.)",
-        "Press Contact: Koutian Wu <k@benchmark-radar.org>",
-        "",
-        "Key Verified Findings (Source: benchmarkradar.ai, v0.18.0 & 150-day live snapshots through 2026-12-26):",
-        "• 43,264 unique AI benchmark/eval/dataset artifacts (79,036 obs.); 99.8% single-source; >10,000/month in Oct & Dec 2026.",
-        "• Material-indexing catalogs (n=2,908): 55.6% lack code, 86.0% lack datasets, 61.2% of Claire Radar papers are paper-only.",
-        "• GitHub repo health (n=1,335; 1,261 dated): 10.0% dead 404 or placeholder shells, 34.6% one-day repos, 83.5% stop updating within 30 days (median 2.0 days).",
-        "• Attention inequality: Gini 0.985 for discovery stars (top 1% capture 73.6%; 69.5% have zero stars).",
-        "• Score catalogs (n=1,238): 83.8% cover <10 models, 47.6% of verified-% boards >=75% saturated, only 15 (1.2%) pass 4 basic comparability checks.",
-        "• Frontier model-card scores (2,943 rows, 157 boards): 68.1% of (instrument, protocol) strata are singletons; 0 of 8 near-ceiling headline bests repeat under a fixed protocol.",
-      ].join("\n");
-      navigator.clipboard.writeText(fact).then(() => toast(lang === "en" ? "Copied Press Fact Sheet!" : "已复制媒体通稿核心数据！"));
-    });
   }
 
   document.addEventListener("DOMContentLoaded", init);
