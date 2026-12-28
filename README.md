@@ -5,6 +5,7 @@ Interactive static website for **Big Bench Theory: An Empirical Audit of AI Benc
 - **Live domain:** <https://bigbenchtheory.com>
 - **Media Coverage / Press Inquiries:** Koutian Wu (`k@benchmark-radar.org`)
 - **Stack:** Zero-dependency plain HTML + CSS + vanilla JS + static JSON (`data/autopsy-index.json`, 3,788 merged benchmarkradar.ai records).
+- **Disclaimer:** External audits, defect reports, and ratings surfaced on this site are compiled from published third-party sources via `benchmarkradar.ai`. They are **not our audits** and **do not represent our views**; we do not rate or grade benchmarks—we only categorize and index existing published ratings and structural metadata.
 
 ## Interactive Features
 1. **The Benchmark Autopsy:** Instant search over 3,788 merged benchmarkradar.ai records with BFE levels, primary-source audit flags, verdict stamps, and 1200×630 PNG share-card download.

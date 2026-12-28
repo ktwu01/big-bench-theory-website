@@ -31,13 +31,14 @@
       kpi3_s: "2,943 scores · 0/8 headline repeats",
       kpi4_l: "Pass 4 basic score checks",
       kpi4_s: "15 of 1,238 score-catalog records",
-      s1_num: "01 / Interactive Forensic Tool",
+      s1_num: "01 / Catalog & Third-Party Audit Index",
       s1_title: "The Benchmark Autopsy: Check Any Benchmark in 1 Second",
-      s1_desc: "Search all 3,788 merged benchmarkradar.ai catalog records (v0.18.0 + BFE 1.1 model-card levels + primary-source defect audits). Export a 1200×630 forensic share card straight to X or Xiaohongshu.",
+      s1_desc: "Search all 3,788 merged benchmarkradar.ai catalog records (v0.18.0 + BFE 1.1 model-card levels + categorized third-party published audits). Export a 1200×630 summary card straight to X or Xiaohongshu.",
+      audit_disclaimer: "Notice: Audits, defect reports, and ratings shown here come from third-party public sources categorized via benchmarkradar.ai. They are not our audits and do not represent our views. We do not rate or grade benchmarks—we only categorize and index existing published ratings and catalog metadata.",
       btn_random: "Random Autopsy",
       s2_num: "02 / Case Files & The Repression Hypothesis",
       s2_title: "The Benchmark Graveyard & Why Even Conan Checks the CCTV",
-      s2_desc: "Every flagship leaderboard follows the same arc: Measure → Target → Meme → Husk. Every tombstone below links directly to its primary audit.",
+      s2_desc: "Every tombstone below categorizes a published third-party audit or maintainer notice (linked directly to its primary source). These are not our own audits or ratings and do not represent our views—we only organize published reports.",
       conan_title: "Don’t stare at the 96% locked-room score. Pull the CCTV tape—open the traces.",
       conan_desc: "Plain Goodhart’s law explains why scores rot, not why mathematically sophisticated labs keep raising billions on debunked leaderboards. Our Repression & Conan Meme hypothesis frames public benchmarks as institutional repression: the field suppresses messy, expensive human judgment (“is this model actually useful?”) into a clean number, and the repressed returns as compulsive benchmaxxing—locked-room alibis that collapse the instant someone inspects the surveillance tape (raw execution traces). Unlike plain Goodhart, it predicts four distinct pathologies:",
       p1_t: "1. Zombie Persistence",
@@ -76,6 +77,7 @@
       media_contact_p: "For interviews, data slices, embargoed briefings, or speaking requests on AI evaluation and the Big Bench era:",
       btn_press: "Copy Press Fact Sheet (Key Numbers)",
       cite_h: "Cite This Work",
+      footer_disclaimer: "Disclaimer: Third-party audits and ratings indexed on this site are not our audits and do not represent our views. We do not rate or grade benchmarks; we only categorize and index published ratings and structural metadata.",
     },
     zh: {
       nav_autopsy: "榜单尸检",
@@ -101,13 +103,14 @@
       kpi3_s: "2,943 条分数 · 8个近满分榜 0/8 可复现",
       kpi4_l: "通过 4 项基础可比性检查",
       kpi4_s: "1,238 个有分榜中仅 15 个存活",
-      s1_num: "01 / 真实数据互动工具",
+      s1_num: "01 / 目录元数据与第三方审计归类",
       s1_title: "Benchmark 尸检搜索机：1 秒看穿任意榜单",
-      s1_desc: "检索全部 3,788 个合并去重后的 benchmarkradar.ai 目录记录（含 v0.18.0、BFE 1.1 层级与一手坏题审计）。一键导出 1200×630 分享卡片发 X / 小红书。",
+      s1_desc: "检索全部 3,788 个合并去重后的 benchmarkradar.ai 目录记录（含 v0.18.0、BFE 1.1 层级与已归类的第三方公开审计）。一键导出 1200×630 卡片发 X / 小红书。",
+      audit_disclaimer: "声明：此处展示的审计、缺陷报告与评级均来自第三方公开来源（经 benchmarkradar.ai 整理），并非我们的审计，也不代表我们的看法或立场。我们不负责给任何榜单评级，只负责归类与索引既有的公开评级和目录元数据。",
       btn_random: "随机抽一个尸检",
       s2_num: "02 / 翻车档案与压抑假说",
       s2_title: "知名榜单墓碑墙 & 为什么柯南来了也得看监控",
-      s2_desc: "几乎每个明星榜单都逃不出同一条轨迹：Measure（度量）→ Target（目标）→ Meme（梗图）→ Husk（空壳）。每块墓碑均附一手审计出处。",
+      s2_desc: "以下每块墓碑均归类整理自已公开发布的第三方审计或维护者公告（附一手出处链接）。这些并非我们的审计或评级，不代表我们的看法；我们只负责归类整理既有公开报告。",
       conan_title: "别光盯着密室里的 96 分——调监控看 Trace。",
       conan_desc: "单纯的 Goodhart 定律只能解释分数为什么腐烂，却解释不了为什么一群懂数学的人依然拿着已证伪的榜单融数亿美元。我们的「制度性压抑 / 柯南监控梗」假说指出：整个行业把昂贵、模糊但不可替代的人类判断（「这模型到底好不好用」）压抑成了一个干净的数字，被压抑的现实于是以强迫性刷榜的畸形姿态回归——表面是密室里的满分，推开门全是尸体，直到有人调出监控录像（原始 Trace）。它做出了 4 个普通 Goodhart 推导不出的预测：",
       p1_t: "1. 僵尸榜单不死",
@@ -146,6 +149,7 @@
       media_contact_p: "如需采访、定制数据切片、行业报告合作或主题分享，请直接联系：",
       btn_press: "一键复制媒体通稿核心数据",
       cite_h: "学术引用 (BibTeX)",
+      footer_disclaimer: "免责声明：本站索引的第三方审计与评级均非我们的审计，也不代表我们的看法。我们不负责对任何榜单评级，只负责归类既有公开评级与结构性元数据。",
     },
   };
 
@@ -262,8 +266,8 @@
   const FIGS = {
     fig2: {
       src: "assets/fig2-weakness-prevalence.png",
-      en: "Figure 2 (Paper Fig. 3): Prevalence of 12 operational benchmark weaknesses on their native denominators. 10 of 12 exceed 34%; 8 exceed 55%.",
-      zh: "图 2（论文 Fig. 3）：12 项操作性缺陷在各自原生分母上的发生率。12 项中有 10 项超过 34%，8 项超过 55%。",
+      en: "Figure 2 (Paper Fig. 3): Prevalence of 12 operational benchmark weaknesses on their native denominators. 11 of 12 exceed 34%; 9 exceed 55%.",
+      zh: "图 2（论文 Fig. 3）：12 项操作性缺陷在各自原生分母上的发生率。12 项中有 11 项超过 34%，9 项超过 55%。",
     },
     fig1: {
       src: "assets/fig1-corpus-growth.png",
@@ -424,12 +428,12 @@
 
     const alertHtml = it.af
       ? `<div class="audit-alert ${it.v === "SURVIVOR" || it.v === "MEASURE" ? "good" : ""}">
-           <strong>${escapeHtml(it.af)}</strong><br>
+           <strong>${lang === "en" ? "Third-Party Published Report (not our audit or view): " : "第三方公开审计归类（非本站审计，不代表我们的看法）："}${escapeHtml(it.af)}</strong><br>
            ${escapeHtml(it.an || "")}
            ${it.au ? ` <a href="${it.au}" target="_blank" rel="noopener">[Source ↗]</a>` : ""}
          </div>`
       : `<div class="audit-alert ${it.v === "SURVIVOR" ? "good" : ""}">
-           <strong>${lang === "en" ? "Automated Structural Check:" : "自动化结构体检："}</strong>
+           <strong>${lang === "en" ? "Catalog Metadata Category (not a rating):" : "目录元数据归类（非评级）："}</strong>
            ${
              it.v === "PAPER-ONLY"
                ? (lang === "en" ? "Paper-only record in benchmarkradar.ai catalog: no linked code repository, no linked dataset, and zero reported scores." : "benchmarkradar.ai 目录中为纯论文记录：无代码仓库、无数据集链接、0 条评测分数。")
@@ -459,7 +463,12 @@
         <button class="btn btn-sm btn-primary" id="dlAutopsyCard" type="button">${lang === "en" ? "Download Share Card (PNG)" : "下载尸检分享图 (PNG)"}</button>
         <button class="btn btn-sm" id="cpAutopsyPost" type="button">${lang === "en" ? "Copy Post for X" : "复制分享文案"}</button>
         <a class="btn btn-sm" href="https://benchmarkradar.ai/?q=${encodeURIComponent(it.n)}" target="_blank" rel="noopener">${lang === "en" ? "Inspect on benchmarkradar.ai ↗" : "去 benchmarkradar.ai 查全量 ↗"}</a>
-      </div>`;
+      </div>
+      <div class="dossier-disclaimer">${
+        lang === "en"
+          ? "Notice: External audits and ratings surfaced here are not our audits and do not represent our views. We do not rate benchmarks—we only categorize published third-party ratings and catalog metadata."
+          : "声明：此处展示的外部审计与评级并非我们的审计，也不代表我们的看法。我们不负责对任何榜单评级，只负责归类与索引既有公开评级及目录元数据。"
+      }</div>`;
 
     document.getElementById("dlAutopsyCard").addEventListener("click", () => downloadAutopsyPng(it));
     document.getElementById("cpAutopsyPost").addEventListener("click", () => {
@@ -480,8 +489,8 @@
     ctx.strokeRect(24, 24, 1152, 582);
 
     ctx.fillStyle = "#c42b1c";
-    ctx.font = "bold 22px monospace";
-    ctx.fillText("BIG BENCH THEORY · FORENSIC BENCHMARK AUTOPSY", 62, 78);
+    ctx.font = "bold 20px monospace";
+    ctx.fillText("BIG BENCH THEORY · THIRD-PARTY AUDIT & METADATA CATEGORY INDEX", 62, 78);
 
     ctx.fillStyle = "#141413";
     ctx.font = "bold 54px Georgia, serif";
@@ -525,13 +534,19 @@
     });
 
     ctx.fillStyle = "#141413";
-    ctx.font = "25px sans-serif";
-    const note = it.af ? `${it.af}: ${it.an || ""}` : "Check raw traces before trusting any leaderboard score. Source: benchmarkradar.ai (v0.18.0).";
-    wrapText(ctx, note, 62, 434, 1076, 34, 3);
+    ctx.font = "23px sans-serif";
+    const note = it.af
+      ? `Third-party report (${it.af}): ${it.an || ""}`
+      : "Catalog metadata category via benchmarkradar.ai (v0.18.0) — not a rating; inspect primary source & raw traces.";
+    wrapText(ctx, note, 62, 424, 1076, 32, 3);
+
+    ctx.fillStyle = "#52504a";
+    ctx.font = "17px sans-serif";
+    ctx.fillText("Notice: Not our audit and does not represent our views. We do not rate benchmarks—we only categorize published ratings.", 62, 540);
 
     ctx.fillStyle = "#1a5ca8";
-    ctx.font = "bold 22px monospace";
-    ctx.fillText("bigbenchtheory.com  ·  Wu, Liu, Xu (2026)  ·  Source: benchmarkradar.ai", 62, 576);
+    ctx.font = "bold 21px monospace";
+    ctx.fillText("bigbenchtheory.com  ·  Wu, Liu, Xu (2026)  ·  Source: benchmarkradar.ai", 62, 578);
 
     const a = document.createElement("a");
     a.download = `autopsy-${it.n.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
