@@ -67,9 +67,14 @@
       pr_hype: "Load “Typical Launch Chart” Preset",
       btn_dl_receipt: "Download PNG Receipt",
       btn_cp_receipt: "Copy Markdown for README",
-      s6_num: "06 / Reproducible Paper Figures",
-      s6_title: "The Data Behind the Paper",
-      s6_desc: "Every figure below is generated directly from locked benchmarkradar.ai datasets by scripts/analyze_radar_corpus.py and scripts/generate_figures.py.",
+      s6_num: "06 / Paper Figures",
+      s6_title: "Paper Figures (Fig. 1–5)",
+      s6_desc: "Figure numbers match the paper PDF directly (1–5). Switch tabs below to inspect each chart.",
+      ft1: "Fig. 1: Cost Inversion",
+      ft2: "Fig. 2: 43k Corpus Growth",
+      ft3: "Fig. 3: Weakness Prevalence",
+      ft4: "Fig. 4: Concentration & 30-Day Cliff",
+      ft5: "Fig. 5: Saturation & 0/8 Repeat",
       media_contact_h: "Media Coverage",
       cite_h: "Citation",
       footer_disclaimer: "Disclaimer: Third-party audits and ratings indexed on this site are not our audits and do not represent our views. We do not rate or grade benchmarks; we only categorize and index published ratings and structural metadata.",
@@ -134,9 +139,14 @@
       pr_hype: "加载「典型发版柱状图」模板",
       btn_dl_receipt: "下载 PNG 小票图",
       btn_cp_receipt: "复制 Markdown 贴 README",
-      s6_num: "06 / 可复现论文图表",
-      s6_title: "论文核心实证数据",
-      s6_desc: "以下全部图表均由 scripts/analyze_radar_corpus.py 与 scripts/generate_figures.py 直接基于 benchmarkradar.ai 锁定数据集生成。",
+      s6_num: "06 / 论文图表",
+      s6_title: "论文核心图表（图 1–5）",
+      s6_desc: "编号与论文 PDF 完全一一对应（图 1 至图 5），点击下方标签切换查看。",
+      ft1: "图 1：成本反转",
+      ft2: "图 2：4.3 万语料增长",
+      ft3: "图 3：12 项缺陷占比",
+      ft4: "图 4：关注垄断与 30 天悬崖",
+      ft5: "图 5：饱和度与 0/8 复现",
       media_contact_h: "Media Coverage",
       cite_h: "学术引用",
       footer_disclaimer: "免责声明：本站索引的第三方审计与评级均非我们的审计，也不代表我们的看法。我们不负责对任何榜单评级，只负责归类既有公开评级与结构性元数据。",
@@ -254,30 +264,30 @@
   ];
 
   const FIGS = {
-    fig2: {
-      src: "assets/fig2-weakness-prevalence.png",
-      en: "Figure 2 (Paper Fig. 3): Prevalence of 12 operational benchmark weaknesses on their native denominators. 11 of 12 exceed 34%; 9 exceed 55%.",
-      zh: "图 2（论文 Fig. 3）：12 项操作性缺陷在各自原生分母上的发生率。12 项中有 11 项超过 34%，9 项超过 55%。",
-    },
-    fig1: {
-      src: "assets/fig1-corpus-growth.png",
-      en: "Figure 1 (Paper Fig. 2): Annual catalog explosion (3,308 dated records) alongside the 150-day live discovery surge (43,264 unique artifacts; >10,000/month in Oct & Dec 2026).",
-      zh: "图 1（论文 Fig. 2）：目录基准按年份爆发式增长（3,308 条带日期记录）及 150 天实时发现流（43,264 条独立记录，2026 年 10 月与 12 月突破月均 1 万条）。",
-    },
-    fig3: {
-      src: "assets/fig3-attention-concentration.png",
-      en: "Figure 3 (Paper Fig. 4): Winner-take-all empirical Lorenz curves (Gini 0.960–0.985; top 1% capture 63.8%–73.6%) and GitHub repo maintenance cliff (median span 2.0 days; 0.3% active past 1 year).",
-      zh: "图 3（论文 Fig. 4）：极端赢家通吃洛伦兹曲线（基尼系数 0.960–0.985，前 1% 拿走 63.8%–73.6% 关注）与 GitHub 仓库维护悬崖（中位寿命 2.0 天，仅 0.3% 活跃超 1 年）。",
-    },
-    fig4: {
-      src: "assets/fig4-saturation-lifecycle.png",
-      en: "Figure 4 (Paper Fig. 5): Saturation by release cohort (12.5% for 2026 → 82.4% for 2024) and the 8-benchmark protocol-repeat audit (0 of 8 near-ceiling raw bests repeat under a fixed protocol).",
-      zh: "图 4（论文 Fig. 5）：按发布年份统计的饱和率（2026 年 12.5% → 2024 年 82.4%）与 8 个近满分明星榜的固定协议复现审计（0/8 可复现）。",
-    },
-    fig5: {
+    f1: {
       src: "assets/fig5-inverted-bargain.png",
-      en: "Figure 5 [Conceptual / Schematic] (Paper Fig. 1): Marginal cost per trustworthy bit diverging past direct workflow evaluation at t*(S), coupled with the Goodhart–Repression loop.",
-      zh: "图 5 [概念示意图]（论文 Fig. 1）：共享公榜的每比特可信信号成本在 t*(S) 处反超直接业务评测，并陷入 Goodhart—压抑循环。",
+      en: "Fig. 1 [Conceptual]: Marginal cost per trustworthy bit for a shared public benchmark diverges past direct workflow evaluation at t*(S), coupled with the Goodhart–Repression loop.",
+      zh: "图 1 [概念示意图]：共享公榜的每比特可信信号成本在 t*(S) 处反超直接业务评测，并进入 Goodhart—压抑循环。",
+    },
+    f2: {
+      src: "assets/fig1-corpus-growth.png",
+      en: "Fig. 2: Annual catalog growth (3,308 dated records) alongside the 150-day live discovery surge (43,264 unique artifacts; >10,000/month in Oct & Dec 2026).",
+      zh: "图 2：目录基准按年份爆发式增长（3,308 条带日期记录）及 150 天实时发现流（43,264 条独立记录，2026 年 10 月与 12 月突破月均 1 万条）。",
+    },
+    f3: {
+      src: "assets/fig2-weakness-prevalence.png",
+      en: "Fig. 3: Prevalence of 12 operational benchmark weaknesses on their native denominators. 11 of 12 exceed 34%; 9 exceed 55%.",
+      zh: "图 3：12 项操作性缺陷在各自原生分母上的发生率。12 项中有 11 项超过 34%，9 项超过 55%。",
+    },
+    f4: {
+      src: "assets/fig3-attention-concentration.png",
+      en: "Fig. 4: Winner-take-all empirical Lorenz curves (Gini 0.960–0.985; top 1% capture 63.8%–73.6%) and GitHub repo maintenance cliff (median span 2.0 days; 0.3% active past 1 year).",
+      zh: "图 4：赢家通吃洛伦兹曲线（基尼系数 0.960–0.985，前 1% 占 63.8%–73.6% 关注）与 GitHub 仓库维护悬崖（中位维护期 2.0 天，仅 0.3% 活跃超 1 年）。",
+    },
+    f5: {
+      src: "assets/fig4-saturation-lifecycle.png",
+      en: "Fig. 5: Saturation by release cohort (12.5% for 2026 → 82.4% for 2024) and the 8-benchmark protocol-repeat audit (0 of 8 near-ceiling raw bests repeat under a fixed protocol).",
+      zh: "图 5：按发布年份统计的饱和率（2026 年 12.5% → 2024 年 82.4%）与 8 个近满分明星榜的固定协议复现审计（0/8 可复现）。",
     },
   };
 
@@ -759,7 +769,7 @@
     renderBets();
     renderSim();
     renderReceipt();
-    selectFig("fig2");
+    selectFig("f1");
 
     try {
       const resp = await fetch("data/autopsy-index.json");
